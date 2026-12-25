@@ -1,0 +1,30 @@
+# Publish only the viewer, the game, and the public production materials.
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+node_modules/
+.env*
+*.blend*
+*.wav
+*.zip
+*.partial.html
+*.dylib
+*.so
+
+# Local work notes and private references
+/AGENTS.md
+/MEMORY.md
+/Presentation-Notes.md
+/*-Specification.md
+/demo-notes/
+/film/
+/film-2027/*.html
+/film-2027/review/
+/film-2027/*.mp4
+/film-2027/process/*.mp4
+/game/*.mp4
+
+# Release assets
+/film-2027/views/
+/film-2027/Yuexiu.cube
