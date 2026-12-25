@@ -1,0 +1,18 @@
+﻿Shot,Subject,First picture,Last picture,Timecode in (60p),Timecode out (exclusive),Frames,Project,First Blender frame,Last Blender frame
+1,Beijing Road at dusk,1,330,00:00:00:00,00:00:05:30,330,Yuexiu-2027.blend,3,332
+2,Centuries under glass,331,565,00:00:05:30,00:00:09:25,235,Yuexiu-2027.blend,333,567
+3,Lanterns along the arcade,566,720,00:00:09:25,00:00:12:00,155,Yuexiu-2027.blend,568,722
+4,A steamer of siu mai,721,850,00:00:12:00,00:00:14:10,130,Yuexiu-2027.blend,723,852
+5,A sip between friends,851,1010,00:00:14:10,00:00:16:50,160,Yuexiu-2027.blend,853,1012
+6,Hot from the kitchen,1011,1170,00:00:16:50,00:00:19:30,160,Yuexiu-2027.blend,1013,1172
+7,Measuring the hour,1171,1395,00:00:19:30,00:00:23:15,225,Yuexiu-2027.blend,1173,1397
+8,Five goats bearing grain,1396,1707,00:00:23:15,00:00:28:27,312,Yuexiu-2027.blend,1398,1709
+9,Kapok Gate,1708,1962,00:00:28:27,00:00:32:42,255,Yuexiu-2027.blend,1710,1964
+10,Through the eastern arch,1963,2370,00:00:32:42,00:00:39:30,408,Yuexiu-2027.blend,1965,2372
+11,New orchids,2371,2515,00:00:39:30,00:00:41:55,145,Yuexiu-2027.blend,2373,2517
+12,Choosing the gold,2516,2677,00:00:41:55,00:00:44:37,162,Yuexiu-2027.blend,2518,2679
+13,Fragrant narcissus,2678,2827,00:00:44:37,00:00:47:07,150,Yuexiu-2027.blend,2680,2829
+14,Mandarin gifts,2828,3020,00:00:47:07,00:00:50:20,193,Yuexiu-2027.blend,2830,3022
+15,A windmill for luck,3021,3185,00:00:50:20,00:00:53:05,165,Yuexiu-2027.blend,3023,3187
+16,A last look east,3186,3357,00:00:53:05,00:00:55:57,172,Yuexiu-2027.blend,3188,3359
+17,Kapok garden,3358,3600,00:00:55:57,00:01:00:00,243,Yuexiu-2027.blend,3360,3602
